@@ -475,6 +475,16 @@ a.pill:hover {
   font-size: 18px;
 }
 
+.project-info p.why {
+  margin-top: 16px;
+  padding-left: 14px;
+  border-left: 3px solid #b9a6ff;
+  font-size: 16px;
+  color: #a8a6b2;
+}
+
+.project-info p.why b { color: #f2f2f4; }
+
 /* list with green tick marks */
 .features {
   list-style: none;
