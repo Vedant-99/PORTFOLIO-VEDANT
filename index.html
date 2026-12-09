@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedant Agarwal | Portfolio</title>
+  <meta name="description" content="Vedant Agarwal - B.Tech CSE student, web developer and DSA problem solver. Projects: PrepPilot and Study-Planner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <a href="#home" class="logo">Vedant<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="assets/MYRESUME.pdf" class="btn btn-small" target="_blank">Resume</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <img src="assets/profile.jpg" alt="Vedant Agarwal" class="hero-photo" onerror="this.remove()" />
+      <div class="hero-shade"></div>
+
+      <div class="hero-left">
+        <p class="hero-hi">Hi, I'm <b>Vedant</b></p>
+        <h1 class="hero-title" id="heroTitle">FULL STACK<br />DEVELOPER</h1>
+      </div>
+
+      <div class="hero-right">
+        <p class="hero-sub">B.Tech CSE · Parul University</p>
+        <p>I build web apps and can solve DSA problems. Currently learning Java, DSA and Web Development.</p>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-light">View My Work</a>
+        <a href="#contact" class="btn btn-dark">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section class="section about reveal" id="about">
+      <div class="photo-card">
+        <img src="assets/profile.jpg" alt="Vedant Agarwal" onerror="this.remove()" />
+        <span class="status"><i></i> Open to internships</span>
+      </div>
+      <div class="about-text">
+        <p class="label">About Me</p>
+        <h2>Hello, I'm <br />Vedant Agarwal</h2>
+        <p>
+          Computer Science student with an interest in Software Development, currently learning
+          Java, Data Structures &amp; Algorithms, and Web Development.
+        </p>
+        <div class="edu">
+          <div>
+            <b>Parul Institute of Technology and Engineering, Vadodara</b>
+            <span>B.Tech in Computer Science Engineering · 2024 – 2028</span>
+            <small>CGPA: 8.4 / 10</small>
+          </div>
+          <div>
+            <b>Holy Public School – 12th Standard</b>
+            <span>CBSE · 2024</span>
+            <small>88%</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section class="section reveal" id="skills">
+      <p class="label center">Technical Skills</p>
+      <h2 class="center">Technologies I Work With</h2>
+      <div class="cards skills">
+        <article class="card">
+          <h3>Languages</h3>
+          <div class="tags"><span>Python</span><span>Java</span><span>C</span><span>SQL</span></div>
+        </article>
+        <article class="card">
+          <h3>Frontend</h3>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="card">
+          <h3>Backend &amp; Database</h3>
+          <div class="tags"><span>Node.js</span><span>MySQL</span></div>
+        </article>
+        <article class="card">
+          <h3>Cloud &amp; DevOps</h3>
+          <div class="tags"><span>AWS</span><span>Git</span><span>GitHub Actions</span></div>
+        </article>
+      </div>
+
+      <div class="marquee">
+        <div class="track">
+          <span class="pill">Python</span><span class="pill">Java</span><span class="pill">C</span><span class="pill">SQL</span>
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span>
+          <span class="pill">Node.js</span><span class="pill">MySQL</span>
+          <span class="pill">AWS</span><span class="pill">Git</span><span class="pill">GitHub Actions</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section class="section reveal" id="projects">
+      <p class="label center">My Work</p>
+      <h2 class="center">Featured Projects</h2>
+
+      <div class="project-list">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card">
+          <div class="project-img">
+            PrepPilot
+            <img src="assets/preppilot.png" alt="PrepPilot screenshot" onerror="this.remove()" />
+          </div>
+          <div class="project-info">
+            <span class="project-badge">Major Project</span>
+            <h3>PrepPilot</h3>
+            <p>
+              An interview-prep web app. Practice mock interviews with voice, scan your resume
+              against skills, and track your job applications in one place.
+            </p>
+            <ul class="features">
+              <li>Mock interview room with 39 questions</li>
+              <li>Resume scanner (PDF upload + skill match)</li>
+              <li>Placement tracker and coding practice tracker</li>
+              <li>Secure login with hashed passwords</li>
+            </ul>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>FastAPI</span><span>SQLite</span></div>
+            <div class="project-links">
+              <a class="btn btn-light" href="https://preppilot-bvl6.onrender.com" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-outline" href="https://github.com/Vedant-99/prepPilot" target="_blank" rel="noopener">View Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2  -->
+        <article class="project-card reverse">
+          <div class="project-img">
+            Study-Planner
+            <img src="assets/studyplanner.png" alt="Study-Planner screenshot" onerror="this.remove()" />
+          </div>
+          <div class="project-info">
+            <span class="project-badge">Web App</span>
+            <h3>Study-Planner</h3>
+            <p>
+              A study and task planner for students. Add your subjects and deadlines, then tick
+              off tasks as you finish them.
+            </p>
+            <ul class="features">
+              <li>Login system, every user sees only their own data</li>
+              <li>Subjects, deadlines and task tick-off</li>
+              <li>Deployed live with README and screenshots</li>
+            </ul>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <div class="project-links">
+              <a class="btn btn-light" href="https://study-planner-1-mges.onrender.com/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-outline" href="https://github.com/Vedant-99/study-planner" target="_blank" rel="noopener">View Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="center muted note">PrepPilot and Study-Planner runs on a free server, so the first visit can take about 30 seconds to wake up.</p>
+    </section>
+
+
+    <!-- 5. ACHIEVEMENTS -->
+    <section class="section reveal" id="achievements">
+      <p class="label center">Problem Solving</p>
+      <h2 class="center">Achievements</h2>
+      <div class="counters">
+        <div class="counter"><b data-target="300" data-suffix="+">0</b><span>DSA problems on LeetCode</span></div>
+        <div class="counter"><b data-target="270" data-suffix="+">0</b><span>DSA problems on GeeksforGeeks</span></div>
+        <div class="counter"><b data-target="3254" data-suffix="+">0</b><span>Hackos on HackerRank</span></div>
+        <div class="counter"><b data-target="8.4" data-suffix="">0</b><span>CGPA out of 10</span></div>
+      </div>
+      <div class="profiles">
+        <a class="pill" href="https://leetcode.com/u/v_agarwal2005/" target="_blank" rel="noopener">LeetCode ↗</a>
+        <a class="pill" href="https://www.geeksforgeeks.org/profile/vagarwatgk6?tab=activity" target="_blank" rel="noopener">GeeksforGeeks ↗</a>
+        <a class="pill" href="https://www.hackerrank.com/profile/v_agarwal0309" target="_blank" rel="noopener">HackerRank ↗</a>
+      </div>
+    </section>
+
+    <!-- 6. CERTIFICATIONS (each has a PDF in assets/certificates/) -->
+    <section class="section reveal" id="certifications">
+      <p class="label center">Credentials</p>
+      <h2 class="center">Certifications</h2>
+      <div class="certs">
+
+        <div class="cert">
+          <div>
+            <h3>AWS Academy Graduate – Data Engineering</h3>
+            <p>AWS Academy · March 2026</p>
+          </div>
+          <a class="btn btn-light" href="assets/AWS_Academy_Graduate_Cloud_Foundations__Training_Badge_.pdf" target="_blank" rel="noopener">View Certificate</a>
+        </div>
+
+        <div class="cert">
+          <div>
+            <h3>Python By IBM</h3>
+            <p>Etrain Education · December 2025</p>
+          </div>
+          <a class="btn btn-light" href="assets/Python Certificate.pdf" target="_blank" rel="noopener">View Certificate</a>
+        </div>
+
+        <div class="cert">
+          <div>
+            <h3>JavaScript</h3>
+            <p>Pearson · April 2025</p>
+          </div>
+          <a class="btn btn-light" href="assets/JavaScript Certificate.pdf" target="_blank" rel="noopener">View Certificate</a>
+        </div>
+
+        <div class="cert">
+          <div>
+            <h3>HTML and CSS</h3>
+            <p>Pearson · February 2025</p>
+          </div>
+          <a class="btn btn-light" href="assets/HTML&CSS Certificate.pdf" target="_blank" rel="noopener">View Certificate</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section class="section reveal" id="contact">
+      <div class="contact-box">
+        <div>
+          <p class="label">Contact</p>
+          <h2>Let's Build Something Together.</h2>
+          <p class="muted">I'm looking for an internship. Send me a message, or find me here:</p>
+          <div class="socials">
+            <a class="pill" href="mailto:v.agarwal0309@gmail.com">Email</a>
+            <a class="pill" href="https://github.com/Vedant-99" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="pill" href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="row">
+            <input type="text" id="fname" placeholder="First name" required />
+            <input type="text" id="lname" placeholder="Last name" />
+          </div>
+          <input type="email" id="email" placeholder="Email address" required />
+          <textarea id="message" rows="5" placeholder="Type your message..." required></textarea>
+          <button class="btn btn-light" type="submit">Send Message</button>
+          <p id="formNote"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div>Computer Science Student<br />Web Development · DSA</div>
+      <div>Status<br /><span class="green">Open to internships</span></div>
+      <div><a href="mailto:v.agarwal0309@gmail.com">v.agarwal0309@gmail.com</a></div>
+    </div>
+    <h2 class="big-name">VEDANT</h2>
+    <div class="footer-bottom">
+      <span>© 2026 Vedant Agarwal. Built with HTML, CSS and JavaScript.</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
