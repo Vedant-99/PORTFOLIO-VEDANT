@@ -1,7 +1,7 @@
 # Vedant Agarwal | Portfolio Website
 My personal portfolio webiste, built with **plain HTML, CSS and JavaScript**. 
 
-**Live site:** 
+**Live site:** https://vedant-99.github.io/PORTFOLIO-VEDANT/
 
 ## About
 I am a B.Tech Computer Science student at Parul University. This site shows my projects, skills, coding profiles, certifications and how to contact me. 
